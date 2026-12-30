@@ -1,2 +1,5 @@
-# codefaiz-imrah-retail-shop-system
-Retail shop system by syedaimrah
+# Retail shop system
+
+Built by **syedaimrah** with CodeFaiz Studio.
+
+Live website: https://smartestdeveloper.tech/imrah/retail-shop-system/
